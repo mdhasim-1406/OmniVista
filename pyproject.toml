@@ -1,0 +1,62 @@
+[project]
+name = "synapse"
+version = "1.0.0"
+description = "Automated contextual incident triage and root cause analysis system"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi",
+  "uvicorn[standard]",
+  "sqlalchemy[asyncio]",
+  "asyncpg",
+  "alembic",
+  "pydantic",
+  "pydantic-settings",
+  "httpx",
+  "redis[hiredis]",
+  "chromadb",
+  "structlog",
+  "python-dotenv",
+  "tenacity",
+  "tiktoken",
+  "websockets",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+  "pytest-asyncio",
+  "pytest-cov",
+  "httpx",
+  "factory-boy",
+  "ruff",
+  "mypy",
+  "pre-commit",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "."}
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+markers = [
+  "integration: integration test suite",
+  "e2e: end-to-end test suite",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+ignore_missing_imports = true

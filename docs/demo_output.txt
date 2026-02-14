@@ -1,0 +1,58 @@
+[96m🔍 Submitting error to Synapse...[0m
+[92m📋 Incident created: 6daef602-9f04-47a3-a686-30cbd7ebaec4[0m
+[92m🚀 Investigation started: f5313315-abf0-4561-b2ad-dcae176426f8[0m
+[96m⏳ CLASSIFICATION[0m
+   ├── Model: meta-llama/llama-3.3-70b-instruct:free
+   ├── Action: Classified error severity and category
+   ├── Cost: $0.0001
+   └── Duration: 3578ms
+[96m⏳ MEMORY_LOOKUP[0m
+   ├── Model: fallback
+   ├── Action: Found 4 similar past incidents for reference
+   ├── Cost: $0.0000
+   └── Duration: 888ms
+[96m⏳ CONTEXT_GATHERING[0m
+   ├── Model: fallback
+   ├── Action: Context gathering degraded: repository data unavailable
+   ├── Cost: $0.0000
+   └── Duration: 545ms
+[96m⏳ HYPOTHESIS_GENERATION[0m
+   ├── Model: meta-llama/llama-3.3-70b-instruct:free
+   ├── Action: Generated 3 hypotheses
+   ├── Cost: $0.0001
+   └── Duration: 11680ms
+[96m⏳ HYPOTHESIS_VERIFICATION[0m
+   ├── Model: meta-llama/llama-3.3-70b-instruct:free
+   ├── Action: Verified hypothesis #1: confirmed
+   ├── Cost: $0.0001
+   └── Duration: 3774ms
+[96m⏳ HYPOTHESIS_VERIFICATION[0m
+   ├── Model: meta-llama/llama-3.3-70b-instruct:free
+   ├── Action: Verified hypothesis #2: inconclusive
+   ├── Cost: $0.0001
+   └── Duration: 4160ms
+[96m⏳ HYPOTHESIS_VERIFICATION[0m
+   ├── Model: meta-llama/llama-3.3-70b-instruct:free
+   ├── Action: Verified hypothesis #3: inconclusive
+   ├── Cost: $0.0001
+   └── Duration: 3360ms
+[96m⏳ ROOT_CAUSE_SYNTHESIS[0m
+   ├── Model: meta-llama/llama-3.3-70b-instruct:free
+   ├── Action: Determined root cause
+   ├── Cost: $0.0001
+   └── Duration: 4122ms
+[96m⏳ LEARNING[0m
+   ├── Model: fallback
+   ├── Action: Learning degraded: indexing failed
+   ├── Cost: $0.0000
+   └── Duration: 12ms
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[92m📊 Investigation Complete[0m
+   ├── Root Cause: Legacy adapter deprecation
+   ├── Fix: Update the legacy adapter to a supported version
+   ├── Confidence: 80.0%
+   ├── Total Cost: $0.0005
+   ├── Duration: 32145ms
+   ├── Models Used: 1
+   └── Trace Steps: 9
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
